@@ -1,0 +1,16 @@
+Extrait de code
+# Rapports générés lors des tests
+*.txt
+rapports/
+test-rapports/
+
+# Fichiers temporaires et éditeurs
+.DS_Store
+*.swp
+*~
+.vscode/
+
+# Clés et secrets éventuels
+*.pem
+*.key
+.env
