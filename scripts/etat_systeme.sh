@@ -18,13 +18,13 @@ DOSSIER_DEST="$1"
 # 2. Verifier que le dossier existe
 if [ ! -d "$DOSSIER_DEST" ]; then
     echo "Erreur : le dossier '$DOSSIER_DEST' n'existe pas." >&2
-    exit 2
+    exit 1
 fi
 
 # 3. Verifier que le dossier est accessible en ecriture
 if [ ! -w "$DOSSIER_DEST" ]; then
     echo "Erreur : le dossier '$DOSSIER_DEST' n'est pas accessible en ecriture." >&2
-    exit 3
+    exit 1
 fi
 
 # Supprimer un eventuel slash final pour eviter les doubles slashs (//)
